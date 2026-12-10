@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術資料｜スリップリング｜株式会社ヒサワ技研</title>
+<meta name="description" content="スリップリングの構造（摺動式・水銀式）と、ヒサワ技研独自のプラネタリーコネクタの技術資料。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sub.css">
+<link rel="stylesheet" href="css/page-slipring.css">
+</head>
+<body>
+
+<!-- ===== ヘッダー（index.htmlと共通） ===== -->
+<header class="header">
+  <div class="header__inner">
+    <p class="header__logo"><a href="./"><img src="img/logo.png" alt="Hisawa Giken 株式会社ヒサワ技研" width="350" height="68"></a></p>
+    <nav class="gnav" id="gnav" aria-label="グローバルナビゲーション">
+      <ul class="gnav__list">
+        <li class="gnav__item"><a href="./">TOP</a></li>
+        <li class="gnav__item has-sub is-current">
+          <button type="button" class="gnav__toggle" aria-expanded="false">スリップリング</button>
+          <ul class="gnav__sub">
+            <li><a href="slipring-standard.html">標準品</a></li>
+            <li><a href="slipring-cases.html">応用事例</a></li>
+            <li><a href="slipring-tech.html">技術資料</a></li>
+          </ul>
+        </li>
+        <li class="gnav__item has-sub">
+          <button type="button" class="gnav__toggle" aria-expanded="false">特注コネクタ・配線事業</button>
+          <ul class="gnav__sub">
+            <li><a href="connector-vacuum.html">真空コネクタ</a></li>
+            <li><a href="connector-custom.html">特注コネクタ</a></li>
+            <li><a href="connector-tech.html">技術資料</a></li>
+          </ul>
+        </li>
+        <li class="gnav__item"><a href="cable-assembly.html">ケーブルアセンブリ</a></li>
+        <li class="gnav__item"><a href="measurement.html">計測事業</a></li>
+        <li class="gnav__item"><a href="facility.html">社内設備</a></li>
+        <li class="gnav__item"><a href="company.html">会社情報</a></li>
+      </ul>
+      <a class="gnav__contact" href="contact.html">
+        <svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1 1l12 9 12-9M1 17l9-7M25 17l-9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>お問合せ
+      </a>
+      <ul class="gnav__sns">
+        <li><a href="https://x.com/hisawagiken" target="_blank" rel="noopener" aria-label="X（旧Twitter）"><svg viewBox="0 0 24 24" class="ico-x"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.3H4.3z"/></svg></a></li>
+        <li><a href="https://www.youtube.com/@HisawaGiken" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 40 28" class="ico-yt"><rect width="40" height="28" rx="7" fill="#f00"/><path d="M16 8l11 6-11 6z" fill="#fff"/></svg></a></li>
+      </ul>
+    </nav>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-controls="gnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <div class="a-pttl"><p class="a-pttl__txt">スリップリング</p></div>
+  <nav class="a-bc" aria-label="パンくずリスト"><ol class="container"><li><a href="./">TOP</a></li><li><a href="slipring-standard.html">スリップリング</a></li><li aria-current="page">技術資料</li></ol></nav>
+
+  <section class="a-tech-intro">
+    <div class="container">
+      <h1 class="a-hd">技術資料</h1>
+      <div class="a-what">
+        <div class="a-what__txt">
+          <h2>スリップリングとは<br>回転体と固定側を電気的に接続するための製品です。</h2>
+          <p>回転テーブル上のテレビを回転させたい場合、コードが絡まるという問題が発生します。スリップリングがこの問題を解決します。</p>
+        </div>
+        <div class="a-what__fig">
+          <figure><figcaption><span class="pill">スリップリングがない場合</span><b>コードが絡まる</b></figcaption><img src="img/s_tech_tv1.png" alt="スリップリングがない場合、回転テーブルのコードが絡まる図" width="222" height="253"></figure>
+          <i class="a-what__arrow" aria-hidden="true"></i>
+          <figure><figcaption><span class="pill pill--blue">スリップリングを使用した場合</span><b>コードが絡まずスムーズに回転</b></figcaption><img src="img/s_tech_tv2.png" alt="スリップリングを使用した場合、コードが絡まずスムーズに回転する図" width="245" height="253"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 従来のスリップリング構造 ===== -->
+  <section class="a-conv">
+    <div class="container">
+      <h2 class="a-conv__ttl">従来のスリップリング構造</h2>
+      <p class="a-conv__lead">従来のスリップリングの構造には大きく分けて、摺動式と水銀式の２通りの方法があります。</p>
+      <div class="a-conv__cards">
+        <div class="a-conv__card"><h3>摺動式</h3><p>摺動部材が回転リングに接触し、電気を伝達する構造。<br>摺動部材にはカーボンブラシ、板ばね、ワイヤーなどがある。</p><figure><img src="img/s_tech_slide.png" alt="摺動式スリップリングの構造図（軸体・スリップリング・カーボンブラシ）" width="270" height="337" loading="lazy"></figure></div>
+        <div class="a-conv__card"><h3>水銀式</h3><p>金属のコップに水銀を入れそこに金属の棒を立てた構造。水銀の代替としてガリウム合金を使用したものもあるが、ガリウム合金は液体金属脆化の問題がある。</p><figure><img src="img/s_tech_mercury.png" alt="水銀式スリップリングの構造図（回転軸・水銀・金属のコップ）" width="315" height="292" loading="lazy"></figure></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ヒサワ技研のスリップリング ===== -->
+  <section class="a-planet">
+    <div class="container">
+      <h2 class="a-ttl">ヒサワ技研のスリップリング</h2>
+      <h3 class="a-planet__name">プラネタリーコネクタ<span>自社オリジナル技術</span></h3>
+      <p class="a-planet__txt">回転軸と固定側の間に挟まれたローラー集電子が回転軸の回転に伴い転動する構造。</p>
+      <div class="a-planet__row">
+        <figure class="a-planet__struct"><figcaption>構造図</figcaption><img src="img/s_tech_struct.png" alt="プラネタリーコネクタの構造図" width="477" height="290" loading="lazy"></figure>
+        <figure class="a-planet__photo"><img src="img/s_tech_planetary.jpg" alt="プラネタリーコネクタの分解写真" width="755" height="400" loading="lazy"></figure>
+      </div>
+      <h3 class="a-h3">プラネタリーコネクタの特徴</h3>
+      <ul class="a-feat">
+          <li><img src="img/s_tech_icon1.png" alt="" width="116" height="116" loading="lazy"><span>水銀未使用</span></li>
+          <li><img src="img/s_tech_icon2.png" alt="" width="116" height="116" loading="lazy"><span>低接触抵抗</span></li>
+          <li><img src="img/s_tech_icon3.png" alt="" width="116" height="116" loading="lazy"><span>長寿命</span></li>
+          <li><img src="img/s_tech_icon4.png" alt="" width="116" height="116" loading="lazy"><span>一部部品の交換で<br>更に使用延長可</span></li>
+          <li><img src="img/s_tech_icon5.png" alt="" width="116" height="116" loading="lazy"><span>ノイズレス</span></li>
+          <li><img src="img/s_tech_icon6.png" alt="" width="116" height="116" loading="lazy"><span>回転トルクが<br>小さい</span></li>
+          <li><img src="img/s_tech_icon7.png" alt="" width="116" height="116" loading="lazy"><span>摩耗粉なし</span></li>
+          <li><img src="img/s_tech_icon8.png" alt="" width="116" height="116" loading="lazy"><span>設計の<br>自由度が高い</span></li>
+      </ul>
+      <h3 class="a-h3">使用例</h3>
+      <div class="a-uses">
+        <section class="a-use">
+          <h4 class="a-use__hd"><span>使用例 - 1</span>フープメッキ装置</h4>
+          <div class="a-use__body">
+            <div class="a-use__txt"><p class="a-use__catch">長いケープ状の金属テープ（フープ材）全体を<br class="pc">メッキする方法</p><ul class="a-uses__list"><li>フープ材をマイナス電位にすることでメッキ槽中の金属イオン（プラス電位）を引き寄せる。</li><li>ロータリーコネクタが回転するためフープ材は摺動することなくマイナス電位を保持できる。</li></ul></div>
+            <figure><img src="img/s_tech_use1.jpg" alt="フープメッキ装置でのロータリーコネクタ使用例" width="535" height="405" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="a-use">
+          <h4 class="a-use__hd"><span>使用例 - 2</span>2ch製品の使用例</h4>
+          <div class="a-use__body">
+            <div class="a-use__txt"><ul class="a-uses__list"><li>ファンの回転時の羽の挙動を確認する目的<br class="sp">（騒音の解消のための解析）</li><li>羽に取り付けたひずみゲージ信号を固定側に取り出す。</li></ul></div>
+            <figure><img src="img/s_tech_use2.jpg" alt="ひずみゲージ信号を2ch RCで取り出す使用例" width="520" height="360" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="a-use">
+          <h4 class="a-use__hd"><span>使用例 - 3</span>放電加工機</h4>
+          <div class="a-use__body">
+            <div class="a-use__txt"><ul class="a-uses__list"><li>インジェクターは自動車エンジンのシリンダ内部に霧状の燃料を噴射するための部品です。</li><li>インジェクターには微細な穴が多数加工されており、この微細孔加工にロータリーコネクタが使用されています。</li></ul></div>
+            <figure><img src="img/s_tech_use3.jpg" alt="放電加工機でのロータリーコネクタ使用例" width="520" height="342" loading="lazy"></figure>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== お問合せ ===== -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__txt">
+        <h2>お問合せ</h2>
+        <p class="lead">どんなことでもお気軽にご相談ください。</p>
+        <p class="note">図面がある場合は、より具体的なご提案がスムーズに行えます。</p>
+      </div>
+      <div class="contact__box">
+        <div class="contact__col">
+          <p class="contact__h">お電話でのお問合せ</p>
+          <a class="contact__btn" href="tel:0364248123"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>03-6424-8123</a>
+          <p class="contact__info">［ 受付時間 ］9:00 ～17:00<br>［ 定 休 日 ］土･日･祝</p>
+        </div>
+        <div class="contact__col">
+          <p class="contact__h">メールでのお問合せ</p>
+          <a class="contact__btn contact__btn--mail" href="contact.html"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1 1l12 9 12-9M1 17l9-7M25 17l-9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>お問合せフォーム</a>
+          <p class="contact__info contact__info--c">24時間受付中</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__company">
+      <p class="footer__logo"><img src="img/logo.png" alt="Hisawa Giken" width="350" height="68"></p>
+      <p class="footer__name">株式会社 ヒサワ技研</p>
+      <address>〒144-0055<br>東京都大田区仲六郷4-32-6 innoba大田 401号室<br>TEL：03-6424-8123</address>
+    </div>
+    <div class="footer__nav">
+      <ul class="fnav">
+        <li><a href="./" class="fnav__top">TOP</a></li>
+        <li><a href="slipring-standard.html">スリップリング</a><ul><li><a href="slipring-standard.html">標準品</a></li><li><a href="slipring-cases.html">応用事例</a></li><li><a href="slipring-tech.html">技術資料</a></li></ul></li>
+        <li><a href="connector-vacuum.html">特注コネクタ・配線事業</a><ul><li><a href="connector-vacuum.html">真空コネクタ</a></li><li><a href="connector-custom.html">特注コネクタ</a></li><li><a href="connector-tech.html">技術資料</a></li></ul></li>
+        <li><a href="cable-assembly.html">ケーブルアセンブリ</a><ul><li><a href="cable-assembly.html#case1">事例1</a></li><li><a href="cable-assembly.html#case2">事例2</a></li><li><a href="cable-assembly.html#tech">技術資料</a></li></ul></li>
+      </ul>
+      <ul class="fnav">
+        <li><a href="measurement.html">計測事業</a><ul><li><a href="measurement.html#keyence1">キーエンス1</a></li><li><a href="measurement.html#keyence2">キーエンス2</a></li><li><a href="measurement.html#keyence3">キーエンス3</a></li></ul></li>
+        <li><a href="facility.html">社内設備</a></li>
+        <li><a href="company.html">会社情報</a></li>
+        <li><a href="contact.html">お問合せ</a></li>
+        <li class="fnav__npo"><a href="https://www.dreampossibility.com/" target="_blank" rel="noopener"><img src="img/npo.png" alt="認定NPO法人 D×P" width="190" height="48"></a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">Copyright (C) HISAWA. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
