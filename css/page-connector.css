@@ -1,0 +1,167 @@
+@charset "UTF-8";
+/* ==== 担当B：真空コネクタ／特注コネクタ／技術資料／ケーブルアセンブリ／計測事業 ページ固有 ==== */
+
+/* ---- 製品カード（2列） ---- */
+.cn-grid{display:grid;grid-template-columns:repeat(2,555px);justify-content:space-between;row-gap:75px}
+.cn-item__ttl{text-align:center;font-size:34px;font-weight:500;line-height:1.2;letter-spacing:.04em;color:#333;padding-bottom:42px;position:relative;margin-bottom:50px}
+.cn-item__ttl::after{content:"";position:absolute;left:50%;bottom:0;width:30px;height:5px;margin-left:-15px;background:var(--blue)}
+.cn-item__img img{width:100%;height:auto}
+.cn-item .b-spec{margin-top:30px}
+
+/* ---- 「他社で断られた難題も」帯 ---- */
+.cn-strong{background:linear-gradient(#f3f8fe,#fbfdff 60%,#fff);padding:72px 0 78px}
+.cn-strong__ttl{text-align:center;font-size:40px;font-weight:700;letter-spacing:.04em;color:#0e3a7a;text-shadow:0 0 6px #fff,0 0 12px #fff}
+.cn-strong__lead{width:1030px;max-width:100%;margin:22px auto 26px;padding:16px 20px;background:#fff;border-radius:10px;text-align:center;font-size:20px;line-height:1.8;letter-spacing:.04em}
+.cn-strong__cards{display:grid;grid-template-columns:repeat(2,555px);justify-content:space-between}
+.cn-card{background:#fff;border-radius:6px;box-shadow:4px 6px 10px rgba(30,80,160,.22);overflow:hidden}
+.cn-card h3{height:108px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#e6f0fd,#cbdff8);color:#0e3a7a;font-size:30px;font-weight:700;letter-spacing:.08em}
+.cn-card p{padding:34px 65px 40px;font-size:15px;line-height:26px;letter-spacing:.04em;min-height:200px}
+.cn-strong__msg{margin-top:38px;text-align:center;color:var(--blue);font-size:24px;font-weight:700;letter-spacing:.06em}
+
+/* ---- 技術資料：タイプ選択 ---- */
+.tc-intro{display:flex;justify-content:space-between;align-items:flex-start;margin-top:10px}
+.tc-intro__txt{padding-top:50px}
+.tc-intro__txt h2{color:var(--blue);font-size:22px;font-weight:700;line-height:32px;letter-spacing:0}
+.tc-intro__txt p{margin-top:10px;font-size:15px}
+.tc-btns{display:flex;gap:20px}
+.tc-btns a{position:relative;display:block;width:190px;background:#13519e;border-radius:0 0 6px 6px;color:#fff;text-align:center;font-size:21px;font-weight:700;line-height:1.15;letter-spacing:.02em;transition:opacity .2s}
+.tc-btns a:hover{opacity:.85}
+.tc-btns img{display:block;width:190px;height:108px}
+.tc-btns span{display:flex;align-items:center;justify-content:center;height:62px;padding-bottom:12px;position:relative}
+.tc-btns a::after{content:"";position:absolute;left:50%;bottom:-17px;width:40px;height:20px;margin-left:-20px;background:#13519e;border-radius:0 0 20px 20px}
+.tc-btns a::before{content:"";position:absolute;left:50%;bottom:-8px;width:7px;height:7px;margin-left:-4px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg);z-index:1}
+.tc-feat{margin-top:78px}
+.tc-box{margin-top:30px;border-radius:6px;background:#fff;box-shadow:0 0 6px rgba(40,100,190,.25);overflow:hidden;scroll-margin-top:20px}
+.tc-box__head{display:flex;align-items:center;height:50px;padding-left:15px;background:linear-gradient(#2a6dc2,#1a58aa);color:#fff;font-size:22px;font-weight:700;letter-spacing:.06em}
+.tc-box__head b{display:inline-block;width:40px;height:30px;margin-right:15px;background:#fff;color:var(--blue);border-radius:4px;text-align:center;line-height:30px;font-size:20px}
+.tc-box__body{display:flex;justify-content:space-between;padding:40px 25px 25px 55px}
+.tc-box__txt{width:525px}
+.tc-box__txt h3{color:var(--blue);font-size:24px;font-weight:700;line-height:36px;letter-spacing:.02em;margin-bottom:20px}
+.tc-box__fig{width:510px;display:flex;align-items:center;justify-content:center}
+.tc-box__fig img{width:100%}
+.tc-box--2 .tc-box__fig{width:560px;margin-right:-25px}
+.tc-box .b-spec{border-bottom:2px solid #c5daf0;padding:20px 0}
+.tc-box .b-spec:first-of-type{padding-top:0}
+.tc-box .b-spec:last-child{border-bottom:0}
+.tc-box .b-spec dd{padding-top:7px}
+
+/* ---- ケーブルアセンブリ ---- */
+.ca-intro{display:flex;justify-content:space-between;margin-top:50px}
+.ca-intro__txt{width:555px}
+.ca-intro__txt h2,.ca-tech h2{color:var(--blue);font-size:22px;font-weight:700;line-height:32px;letter-spacing:.04em;margin-bottom:10px}
+.ca-intro__txt>p,.ca-tech p{font-size:15px;line-height:26px;letter-spacing:.02em}
+.ca-intro__txt .b-spec{margin-top:48px}
+.ca-intro__txt .b-spec+.b-spec{margin-top:30px;border-bottom:0}
+.ca-intro__img{width:555px}
+.ca-case{background:#f2f7fd;padding:62px 0 80px;margin-top:60px}
+.ca-case__list{display:grid;grid-template-columns:repeat(2,555px);justify-content:space-between;margin-top:50px}
+.ca-case__img{position:relative;border-top:4px solid var(--blue)}
+.ca-case__img span{position:absolute;left:0;top:0;width:103px;height:38px;background:var(--blue);border-radius:0 0 6px 0;color:#fff;font-size:17px;font-weight:700;line-height:38px;text-align:center;letter-spacing:.1em}
+.ca-case__img img{width:100%;display:block}
+.ca-case__list p{padding:30px 25px 0;font-size:15px;line-height:26px}
+.ca-tech{display:flex;justify-content:space-between;align-items:center;margin-top:50px}
+.ca-tech__txt{width:555px}
+.ca-tech__img{width:555px;border-radius:8px;overflow:hidden}
+.ca-tech__img img{display:block;width:100%}
+.ca-res{margin-top:80px}
+.ca-res__list{display:grid;grid-template-columns:1fr 1fr;margin-top:30px;border:3px solid #dce9f8;border-radius:6px;box-shadow:0 0 6px rgba(40,100,190,.15)}
+.ca-res__list li{padding:25px 25px 25px}
+.ca-res__list li:nth-child(odd){border-right:3px solid #c5daf0}
+.ca-res__list li:nth-child(-n+2){border-bottom:3px solid #c5daf0}
+.ca-res__head{display:flex;align-items:center;gap:25px;margin-bottom:22px}
+.ca-res__no{flex-shrink:0;width:80px;height:80px;background:linear-gradient(#2a6dc2,#1a58aa);border-radius:4px;color:#fff;text-align:center;font-size:15px;font-weight:700;line-height:1;padding-top:15px}
+.ca-res__no b{display:block;font-size:34px;margin-top:6px}
+.ca-res__head h3{color:var(--blue);font-size:22px;font-weight:700;letter-spacing:.04em}
+.ca-res__head p{font-size:15px;margin-top:6px}
+.ca-res__list img{display:block;width:530px;border-radius:6px}
+
+/* ---- 計測事業 ---- */
+.ms-intro{display:flex;justify-content:space-between;margin-top:60px}
+.ms-intro__txt{width:555px}
+.ms-intro__txt h2{color:var(--blue);font-size:30px;font-weight:700;letter-spacing:.08em;line-height:1.2}
+.ms-intro__txt>p{margin-top:18px;font-size:15px;line-height:26px}
+.ms-intro__txt .b-spec{margin-top:26px}
+.ms-intro__txt .b-spec+.b-spec{margin-top:30px;border-bottom:0}
+.ms-intro__img{width:555px}
+.ms-item{padding:56px 0 62px;border-bottom:2px solid #c5daf0}
+.ms-item:last-child{border-bottom:0;padding-bottom:80px}
+.ms-item__body{display:flex;justify-content:space-between}
+.ms-item__img{width:555px}
+.ms-item__txt{width:555px}
+.ms-item__txt>p{font-size:15px;line-height:26px;margin-bottom:20px}
+.ms-item .b-spec{padding:0 0 26px;margin-top:26px;border-bottom:2px solid #c5daf0}
+.ms-item .b-spec:first-of-type{margin-top:0}
+.ms-item .b-spec:last-child{border-bottom:0}
+.ms-item .b-spec dd{font-size:17px;letter-spacing:.1em;padding-top:6px}
+
+@media (max-width:767px){
+  .cn-grid{grid-template-columns:1fr;row-gap:30px}
+  .cn-item{padding-bottom:22px;border-bottom:2px solid #c5daf0}
+  .cn-item:last-child{border-bottom:0;padding-bottom:0}
+  .cn-item__ttl{font-size:24px;padding-bottom:22px;margin-bottom:26px}
+  .cn-item .b-spec{margin-top:24px;border-bottom:0;padding-bottom:0}
+  .cn-strong{padding:44px 0 50px;margin-top:40px}
+  .cn-strong__ttl{font-size:22px;line-height:1.5}
+  .cn-strong__lead{margin:18px 0 18px;padding:12px 18px;font-size:14px;line-height:1.6;text-align:left}
+  .cn-strong__cards{grid-template-columns:1fr;gap:18px}
+  .cn-card h3{height:68px;font-size:21px}
+  .cn-card p{padding:24px 28px;min-height:0;font-size:14px;line-height:22px}
+  .cn-strong__msg{font-size:14.5px;letter-spacing:.02em;line-height:1.6;margin-top:28px}
+
+  .tc-intro{display:block;margin-top:0}
+  .tc-intro__txt{padding:30px 5px 0}
+  .tc-intro__txt h2{font-size:19px;line-height:26px}
+  .tc-intro__txt p{font-size:13px}
+  .tc-btns{flex-wrap:wrap;gap:12px 11px;margin-top:22px}
+  .tc-btns a{width:calc(50% - 6px);font-size:19px}
+  .tc-btns a:nth-child(3){margin-top:18px}
+  .tc-btns img{width:100%;height:auto}
+  .tc-btns span{height:56px}
+  .tc-feat{margin-top:50px}
+  .tc-box{margin-top:16px;border:2px solid #c5daf0;box-shadow:none}
+  .tc-box__head{height:42px;font-size:18px;padding-left:10px}
+  .tc-box__head b{width:36px;height:26px;line-height:26px;font-size:17px;margin-right:12px}
+  .tc-box__body{display:block;padding:18px 22px 20px}
+  .tc-box__txt{width:auto}
+  .tc-box__txt h3{font-size:17px;line-height:26px;margin-bottom:14px}
+  .tc-box__fig,.tc-box--2 .tc-box__fig{width:auto;margin:20px 0 0}
+  .tc-box .b-spec{padding:12px 0;border-bottom-width:1px}
+
+  .ca-intro,.ca-tech,.ms-intro,.ms-item__body{display:block}
+  .ca-intro{margin-top:26px}
+  .ca-intro__txt,.ca-intro__img,.ca-tech__txt,.ca-tech__img,.ms-intro__txt,.ms-intro__img,.ms-item__img,.ms-item__txt{width:auto}
+  .ca-intro__txt h2,.ca-tech h2{font-size:18px;line-height:26px}
+  .ca-intro__txt>p,.ca-tech p,.ms-intro__txt>p,.ms-item__txt>p{font-size:14px;line-height:22px}
+  .ca-intro__txt .b-spec{margin-top:24px}
+  .ca-intro__txt .b-spec+.b-spec{margin-top:16px}
+  .ca-intro__img{margin-top:24px}
+  .ca-case{padding:40px 0 44px;margin-top:40px}
+  .ca-case__list{grid-template-columns:1fr;gap:36px;margin-top:28px}
+  .ca-case__img span{width:76px;height:30px;line-height:30px;font-size:14px}
+  .ca-case__list p{padding:20px 0 0;font-size:14px;line-height:22px}
+  .ca-tech{margin-top:26px}
+  .ca-tech__img{margin-top:22px}
+  .ca-res{margin-top:40px}
+  .ca-res__list{display:block;border:0;box-shadow:none;margin-top:16px}
+  .ca-res__list li{padding:0 0 18px;margin-bottom:18px;border:0!important;border-bottom:3px solid #c5daf0!important}
+  .ca-res__list li:last-child{border-bottom:0!important}
+  .ca-res__head{gap:16px;margin-bottom:14px;align-items:flex-start}
+  .ca-res__no{width:52px;height:52px;font-size:11px;padding-top:9px}
+  .ca-res__no b{font-size:22px;margin-top:3px}
+  .ca-res__head h3{font-size:17px;line-height:1.4}
+  .ca-res__head p{font-size:13px;margin-top:4px}
+  .ca-res__list img{width:100%}
+
+  .ms-intro{margin-top:34px}
+  .ms-intro__txt{padding:0 5px}
+  .ms-intro__txt h2{font-size:18px}
+  .ms-intro__txt>p{margin-top:10px}
+  .ms-intro__txt .b-spec{margin-top:20px}
+  .ms-intro__img{margin:24px 5px 0}
+  .ms-intro__img img{border-radius:6px}
+  .ms-item{padding:34px 0 20px;border-bottom:0}
+  .ms-item__txt{margin-top:22px}
+  .ms-item .b-spec{padding:0 0 16px;margin-top:16px}
+  .ms-item .b-spec:last-child{border-bottom:2px solid #c5daf0}
+  .ms-item .b-spec dd{font-size:14px;padding-top:2px}
+}

@@ -1,0 +1,176 @@
+/* ==== 担当C ==== */
+/* 下層共通：ページタイトル帯・パンくず・セクション見出し（担当C作成分。クラス名は .c- 接頭辞で他担当と衝突させない） */
+.c-pagettl{height:146px;display:flex;align-items:center;justify-content:center;background:#e9f2fc url(../img/f_pagettl.jpg) center/cover no-repeat}
+.c-pagettl h1{color:var(--blue);font-size:40px;font-weight:700;letter-spacing:.06em;line-height:1.2}
+.c-bread{border-bottom:1px solid #c4cbdd}
+.c-bread ol{display:flex;flex-wrap:wrap;align-items:center;height:40px;margin:0 auto;padding:0;list-style:none;font-size:13px;letter-spacing:.04em;color:#222}
+.c-bread li+li::before{content:"";display:inline-block;width:6px;height:6px;margin:0 10px 2px 8px;border-top:1px solid #888;border-right:1px solid #888;transform:rotate(45deg)}
+.c-bread a:hover{color:var(--blue)}
+.c-sec{padding:58px 0 90px}
+.c-ttl{position:relative;margin-bottom:80px;padding-bottom:34px;text-align:center;font-size:32px;font-weight:700;letter-spacing:.1em;color:#333;line-height:1.3}
+.c-ttl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(#ddeeff 0 4px,#b8d1ec 4px 6px)}
+.c-ttl2{position:relative;padding-bottom:26px;text-align:center;font-size:30px;font-weight:700;letter-spacing:.06em;color:#333;line-height:1.3}
+.c-ttl2::after{content:"";position:absolute;left:50%;bottom:0;width:30px;height:4px;margin-left:-15px;background:var(--blue)}
+.c-lead{text-align:center;font-size:15px;line-height:27px;letter-spacing:.04em}
+/* フッター直上にお問合せ帯が無いページ用 */
+.c-nocontact .footer{border-top:1px solid #ccd6dc}
+@media (max-width:767px){
+  .c-pagettl{height:102px;background-image:url(../img/f_pagettl_sp.jpg)}
+  .c-pagettl h1{font-size:26px}
+  .c-bread{display:none}
+  .c-sec{padding:36px 0 50px}
+  .c-ttl{margin-bottom:40px;padding-bottom:16px;font-size:22px;letter-spacing:.2em}
+  .c-ttl2{padding-bottom:18px;font-size:22px}
+  .c-lead{font-size:14px;line-height:22px}
+}
+/* ==== /担当C ==== */
+
+/* ==== 担当B ==== */
+/* 下層共通：青い帯のページタイトル */
+.b-pttl{height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:url(../img/c_ptitle_bg.jpg) center/cover no-repeat;text-align:center}
+.b-pttl h1{color:var(--blue);font-size:40px;font-weight:700;line-height:1.2;letter-spacing:.06em}
+.b-pttl h1 small{display:block;font-size:20px;letter-spacing:.04em;margin-top:2px}
+/* パンくず */
+.b-bc{border-bottom:1px solid #c8d6e6}
+.b-bc ol{display:flex;flex-wrap:wrap;list-style:none;margin:0 auto;padding:0;height:40px;align-items:center;font-size:12px;letter-spacing:.04em}
+.b-bc li+li::before{content:"";display:inline-block;width:5px;height:5px;margin:0 10px 1px 8px;border-top:1px solid #888;border-right:1px solid #888;transform:rotate(45deg)}
+.b-bc a:hover{color:var(--blue)}
+/* ページ内セクション見出し（下に水色の線） */
+.b-hd{padding:52px 0 36px;border-bottom:4px solid #d3e5f8;text-align:center;font-size:30px;font-weight:700;line-height:1.4;letter-spacing:.24em;color:#333}
+.b-hd small{display:block;margin-top:6px;color:var(--blue);font-size:30px;letter-spacing:.24em}
+.b-hd--line{border-bottom:0;padding-bottom:40px;position:relative}
+.b-hd--line::after{content:"";position:absolute;left:50%;bottom:0;width:30px;height:5px;margin-left:-15px;background:var(--blue)}
+.b-lead{margin:52px 0 38px;text-align:center;font-size:15px;letter-spacing:.02em}
+/* 機種名などの見出し（中央・青い短線） */
+.b-ttl{text-align:center;font-size:34px;font-weight:500;line-height:1.2;letter-spacing:.04em;color:#333;padding-bottom:42px;position:relative;margin-bottom:50px}
+.b-ttl::after{content:"";position:absolute;left:50%;bottom:0;width:30px;height:5px;margin-left:-15px;background:var(--blue)}
+/* 青い小ラベル＋説明（dl） */
+.b-spec{display:flex;align-items:flex-start;gap:25px;padding-bottom:28px;border-bottom:2px solid #c5daf0;margin:0}
+.b-spec dt{flex-shrink:0;width:136px;height:40px;background:#1a4f9c;color:#fff;border-radius:4px;text-align:center;line-height:40px;font-size:15px;letter-spacing:.04em}
+.b-spec dd{margin:0;padding-top:5px;font-size:15px;line-height:26px;letter-spacing:.02em}
+/* 青い帯の見出し */
+.b-band{height:62px;display:flex;align-items:center;justify-content:center;background:#1a4f9c;border-radius:6px;box-shadow:0 0 0 2px #e3eefb;color:#fff;font-size:30px;font-weight:700;letter-spacing:.14em}
+.b-band--light{background:#2264b6}
+.b-main{padding-bottom:80px}
+@media (max-width:767px){
+  .b-pttl{height:102px;background-image:url(../img/c_ptitle_bg_sp.jpg)}
+  .b-pttl h1{font-size:24px;letter-spacing:.04em}
+  .b-pttl h1 small{font-size:14px}
+  .b-bc{display:none}
+  .b-hd{padding:34px 0 20px;font-size:21px;letter-spacing:.2em}
+  .b-hd small{font-size:21px;letter-spacing:.04em;margin-top:4px}
+  .b-hd--line{padding-bottom:22px}
+  .b-lead{margin:34px 0 26px;font-size:13px;line-height:1.7}
+  .b-ttl{font-size:24px;padding-bottom:22px;margin-bottom:26px}
+  .b-spec{gap:16px;padding-bottom:20px}
+  .b-spec dt{width:90px;height:26px;line-height:26px;font-size:13px}
+  .b-spec dd{padding-top:0;font-size:13px;line-height:22px}
+  .b-band{height:42px;font-size:19px;letter-spacing:.06em;border-radius:4px;box-shadow:none}
+  .b-main{padding-bottom:44px}
+}
+/* ==== /担当B ==== */
+
+/* ==== 担当A ==== */
+/* 下層共通（スリップリング3ページ用。クラス名は .a- 接頭辞で他担当と衝突させない） */
+/* グロナビ：現在地（ドロップダウンの親ボタン） */
+.gnav__item.is-current>.gnav__toggle{position:relative;color:var(--blue);font-weight:700}
+.gnav__item.is-current>.gnav__toggle::before{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;background:var(--blue)}
+/* 青い帯のページタイトル */
+.a-pttl{display:flex;align-items:center;justify-content:center;height:150px;background:#e8f1fc url(../img/s_pagettl.jpg) center/cover no-repeat}
+.a-pttl__txt{color:var(--blue);font-size:36px;font-weight:700;letter-spacing:.06em;line-height:1.2}
+/* パンくず */
+.a-bc{border-bottom:1px solid #c4ccd9}
+.a-bc ol{display:flex;flex-wrap:wrap;align-items:center;height:40px;list-style:none;font-size:12px;letter-spacing:.02em;color:#222}
+.a-bc li+li::before{content:"";display:inline-block;width:6px;height:6px;margin:0 9px 1px 7px;border-top:1px solid #888;border-right:1px solid #888;transform:rotate(45deg)}
+.a-bc a:hover{color:var(--blue)}
+/* ページ見出し（下に水色の線） */
+.a-hd{padding:58px 0 40px;text-align:center;font-size:28px;font-weight:500;line-height:1.3;letter-spacing:.2em;color:#222;background:linear-gradient(#c9dcf1,#c9dcf1) left bottom/100% 3px no-repeat;box-shadow:0 2px 0 #eef4fb}
+.a-hd span{display:block;margin-top:10px;color:var(--blue);font-size:26px;font-weight:700;letter-spacing:.04em}
+/* 中見出し（中央・青い短線） */
+.a-ttl{position:relative;padding-bottom:28px;text-align:center;font-size:29px;font-weight:500;line-height:1.3;letter-spacing:.04em;color:#222}
+.a-ttl::after{content:"";position:absolute;left:50%;bottom:0;width:30px;height:4px;margin-left:-15px;background:var(--blue)}
+.a-ttl span+span{margin-left:1em}
+/* 小見出し（左に青い棒） */
+.a-h3{position:relative;padding-left:12px;font-size:18px;font-weight:700;line-height:1.3;letter-spacing:.04em;color:#222}
+.a-h3::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:4px;background:var(--blue)}
+/* 青い小ラベル＋説明 */
+.a-spec{display:flex;align-items:flex-start;margin:0}
+.a-spec dt{flex-shrink:0;width:136px;height:40px;line-height:40px;border-radius:3px;background:#1a4f9c;color:#fff;text-align:center;font-size:15px;letter-spacing:.1em}
+.a-spec dd{margin:0 0 0 22px;padding-top:6px;font-size:15px;line-height:25px;letter-spacing:0;color:#222}
+/* 仕様表 */
+.a-tbl-wrap{background:#fff;border:1px solid #c3d4ea;border-radius:4px;box-shadow:0 1px 6px rgba(20,70,140,.15);overflow:hidden}
+.a-tbl{width:100%;border-collapse:collapse;table-layout:fixed;font-size:16px;text-align:center;color:#222}
+.a-tbl th,.a-tbl td{height:50px;padding:4px 6px;border:1px solid #c8d4e6;font-weight:400;vertical-align:middle}
+.a-tbl tr>:first-child{border-left:0}.a-tbl tr>:last-child{border-right:0}
+.a-tbl thead tr:first-child>*{border-top:0}.a-tbl tbody tr:last-child>*{border-bottom:0}
+.a-tbl thead th{background:linear-gradient(#2366b9,#175aaa);color:#fff;border-color:#5b8bc9}
+.a-tbl__link a{display:inline-block;color:#1f55b8;font-size:18px;line-height:1.3;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.a-tbl__link a:hover{color:var(--red)}
+/* 強み（カード2枚）セクション */
+.a-strength{padding:78px 0 77px;background:linear-gradient(#eef4fd 0,#f6f9fe 45%,#fff 80%)}
+.a-strength__ttl{text-align:center;color:#173f7a;font-size:35px;font-weight:700;line-height:1.3;letter-spacing:.02em}
+.a-strength__lead{width:1030px;max-width:100%;margin:16px auto 0;padding:15px 20px;background:#fff;border-radius:6px;text-align:center;font-size:21px;line-height:37px;letter-spacing:.02em;color:#333}
+.a-cards{display:flex;justify-content:space-between;margin-top:18px}
+.a-card{width:555px;min-height:310px;background:#fff;border-radius:6px;box-shadow:0 4px 10px rgba(20,70,140,.2);overflow:hidden}
+.a-card h3{display:flex;align-items:center;justify-content:center;height:110px;background:linear-gradient(#e6f0fd,#c9ddf8);color:#173f7a;font-size:29px;font-weight:700;letter-spacing:.1em}
+.a-card p{padding:34px 84px 30px 66px;font-size:16px;line-height:26px;color:#333}
+.a-strength__foot{margin-top:30px;text-align:center;color:#1a4b93;font-size:20px;font-weight:700;letter-spacing:.04em;line-height:1.5}
+@media (min-width:768px) and (max-width:1199px){
+  .a-cards{gap:20px}.a-card{width:auto;flex:1}.a-card p{padding:28px 30px}
+  .a-tbl-wrap{overflow-x:auto}.a-tbl{min-width:900px}
+}
+@media (max-width:767px){
+  .gnav__item.is-current>.gnav__toggle{color:#222;font-weight:400}
+  .gnav__item.is-current>.gnav__toggle::before{display:none}
+  .a-pttl{height:102px;background-image:url(../img/s_pagettl_sp.jpg)}
+  .a-pttl__txt{font-size:26px;letter-spacing:.04em}
+  .a-bc{display:none}
+  .a-hd{padding:34px 0 18px;font-size:22px}
+  .a-hd span{margin-top:6px;font-size:21px;letter-spacing:.02em}
+  .a-ttl{padding-bottom:20px;font-size:22px;letter-spacing:.02em}
+  .a-ttl span{display:block}.a-ttl span+span{margin-left:0}
+  .a-h3{font-size:18px}
+  .a-spec dt{width:88px;height:26px;line-height:26px;font-size:13px;letter-spacing:.04em}
+  .a-spec dd{margin-left:16px;padding-top:0;font-size:13.5px;line-height:22px}
+  .a-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .a-tbl{min-width:880px;font-size:13px}
+  .a-tbl th,.a-tbl td{height:35px}
+  .a-tbl__link a{font-size:15px}
+  .a-strength{padding:44px 0 40px}
+  .a-strength__ttl{font-size:21px;letter-spacing:.02em}
+  .a-strength__lead{margin-top:20px;padding:14px 18px;text-align:left;font-size:14px;line-height:22px}
+  .a-cards{display:block;margin-top:16px}
+  .a-card{width:auto;min-height:0;margin-bottom:16px}
+  .a-card h3{height:66px;font-size:21px;letter-spacing:.06em}
+  .a-card p{padding:22px 28px 20px;font-size:13.5px;line-height:22px}
+  .a-strength__foot{margin-top:24px;font-size:16px}
+}
+/* ==== /担当A ==== */
+
+/* ==== 下層共通の統一（担当A基準に揃える：現在地・ページタイトル帯・パンくず） ==== */
+/* グロナビ現在地：リンク項目もドロップダウン項目と同じ「青字＋下線」に */
+.gnav__item.is-current>a{position:relative;color:var(--blue);font-weight:700;letter-spacing:.08em}
+.gnav__item.is-current>a::before{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;background:var(--blue)}
+/* ページタイトル帯 */
+.a-pttl,.b-pttl,.c-pagettl{display:flex;flex-direction:column;align-items:center;justify-content:center;height:150px;background:#e8f1fc url(../img/s_pagettl.jpg) center/cover no-repeat;text-align:center}
+.a-pttl__txt,.b-pttl h1,.c-pagettl h1{color:var(--blue);font-size:36px;font-weight:700;letter-spacing:.06em;line-height:1.2}
+.b-pttl h1 small{display:block;font-size:18px;letter-spacing:.04em;margin-top:2px}
+/* パンくず */
+.a-bc,.b-bc,.c-bread{border-bottom:1px solid #c4ccd9}
+.a-bc ol,.b-bc ol,.c-bread ol{display:flex;flex-wrap:wrap;align-items:center;height:40px;margin:0 auto;padding:0;list-style:none;font-size:12px;letter-spacing:.02em;color:#222}
+.a-bc li+li::before,.b-bc li+li::before,.c-bread li+li::before{content:"";display:inline-block;width:6px;height:6px;margin:0 9px 1px 7px;border-top:1px solid #888;border-right:1px solid #888;transform:rotate(45deg)}
+@media (min-width:768px) and (max-width:1599px){
+  .gnav__item.is-current>a::before,.gnav__item.is-current>.gnav__toggle::before{left:10px;right:10px}
+}
+@media (min-width:768px) and (max-width:1199px){
+  .gnav__item.is-current>a::before,.gnav__item.is-current>.gnav__toggle::before{left:8px;right:8px}
+}
+@media (max-width:767px){
+  .gnav__item.is-current>a{color:#222;font-weight:400;letter-spacing:.02em}
+  .gnav__item.is-current>a::before{display:none}
+  .a-pttl,.b-pttl,.c-pagettl{height:102px;background-image:url(../img/s_pagettl_sp.jpg)}
+  .a-pttl__txt,.b-pttl h1,.c-pagettl h1{font-size:26px;letter-spacing:.04em}
+  .b-pttl h1 small{font-size:14px}
+  .a-bc,.b-bc,.c-bread{display:none}
+}
+/* ==== /統一 ==== */
