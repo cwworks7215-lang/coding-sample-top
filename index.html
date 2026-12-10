@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社ヒサワ技研｜スリップリング・特注コネクタ</title>
+<meta name="description" content="“擦る接点”から“転がる接点”へ。転動式ロータリーコネクタ（スリップリング）ならヒサワ技研。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== ヘッダー（追従なし） ===== -->
+<header class="header">
+  <div class="header__inner">
+    <h1 class="header__logo"><a href="./"><img src="img/logo.png" alt="Hisawa Giken 株式会社ヒサワ技研" width="350" height="68"></a></h1>
+    <nav class="gnav" id="gnav" aria-label="グローバルナビゲーション">
+      <ul class="gnav__list">
+        <li class="gnav__item is-current"><a href="./">TOP</a></li>
+        <li class="gnav__item has-sub">
+          <button type="button" class="gnav__toggle" aria-expanded="false">スリップリング</button>
+          <ul class="gnav__sub">
+            <li><a href="#">標準品</a></li>
+            <li><a href="#">応用事例</a></li>
+            <li><a href="#">技術資料</a></li>
+          </ul>
+        </li>
+        <li class="gnav__item has-sub">
+          <button type="button" class="gnav__toggle" aria-expanded="false">特注コネクタ・配線事業</button>
+          <ul class="gnav__sub">
+            <li><a href="#">真空コネクタ</a></li>
+            <li><a href="#">特注コネクタ</a></li>
+            <li><a href="#">技術資料</a></li>
+          </ul>
+        </li>
+        <li class="gnav__item"><a href="#">ケーブルアセンブリ</a></li>
+        <li class="gnav__item"><a href="#">計測事業</a></li>
+        <li class="gnav__item"><a href="#">社内設備</a></li>
+        <li class="gnav__item"><a href="#">会社情報</a></li>
+      </ul>
+      <a class="gnav__contact" href="#contact">
+        <svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1 1l12 9 12-9M1 17l9-7M25 17l-9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>お問合せ
+      </a>
+      <ul class="gnav__sns">
+        <li><a href="https://x.com/hisawagiken" target="_blank" rel="noopener" aria-label="X（旧Twitter）"><svg viewBox="0 0 24 24" class="ico-x"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.3H4.3z"/></svg></a></li>
+        <li><a href="https://www.youtube.com/@HisawaGiken" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 40 28" class="ico-yt"><rect width="40" height="28" rx="7" fill="#f00"/><path d="M16 8l11 6-11 6z" fill="#fff"/></svg></a></li>
+      </ul>
+    </nav>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-controls="gnav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ===== キービジュアル（JSで3枚フェード切替） ===== -->
+  <!-- 素材はデザイン画像1枚のみのため（PC: img/kv1.jpg / SP: img/kv1_sp.jpg）、同じ画像の拡大率・表示位置を変えて3枚にしています。本番では支給の3枚に差し替えてください -->
+  <section class="kv" id="kv">
+    <div class="kv__slides">
+      <div class="kv__slide is-active"></div>
+      <div class="kv__slide kv__slide--2"></div>
+      <div class="kv__slide kv__slide--3"></div>
+    </div>
+    <div class="kv__body">
+      <p class="kv__copy"><span class="l1">“擦る接点"から</span><span class="l2">“転がる接点"へ</span></p>
+      <p class="kv__label">スリップリングならヒサワ技研</p>
+      <div class="kv__dots">
+        <button type="button" class="is-active" aria-label="1枚目"></button>
+        <button type="button" aria-label="2枚目"></button>
+        <button type="button" aria-label="3枚目"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== お悩み ===== -->
+  <section class="worry">
+    <div class="container worry__inner">
+      <h2 class="worry__ttl"><span class="sub">スリップリングの保守で</span><span class="main">こんな悩み<br class="pc">ありませんか？</span></h2>
+      <ul class="worry__list">
+        <li><img src="img/worry_icon1.png" alt="" width="164" height="164"><ul><li>ブラシを使っているが<b>定期的な摩耗粉の除去が必要</b></li><li><b>ブラシの当て方</b>にコツが必要</li></ul></li>
+        <li><img src="img/worry_icon2.png" alt="" width="164" height="164"><ul><li>回転時の<b>摺動音</b>が耳障り</li><li><b>信号ノイズ</b>が乗ってしまう</li></ul></li>
+        <li><img src="img/worry_icon3.png" alt="" width="164" height="164"><ul><li>回転トルクが大きく、<br><b>対象物を傷つける</b></li><li>食品関連のため<br><b>摩耗粉の発生はNG</b></li></ul></li>
+        <li><img src="img/worry_icon4.png" alt="" width="164" height="164"><ul><li><b>水銀製品の代替品</b>を<br>探している</li></ul></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 導入メリット ===== -->
+  <section class="merit">
+    <div class="container">
+      <div class="merit__head">
+        <h2 class="sec-ttl">スリップリングの導入メリット</h2>
+        <p class="merit__lead">技術特性が「現場の変化」に直結</p>
+      </div>
+      <ul class="merit__list">
+        <li><p class="tag">摩耗が少ない</p><h3>交換頻度の大幅低減</h3><p>保守担当者が「また交換？」という<br>ストレスから解放される</p></li>
+        <li><p class="tag">接触抵抗が安定</p><h3>信号が乱れない</h3><p>センサ精度が向上し、<br>不良検出率が上がる</p></li>
+        <li><p class="tag">低トルク</p><h3>惰性で回転する</h3><p>フープ材を傷つけない</p></li>
+        <li><p class="tag">水銀レス</p><h3>規制・安全対応が容易</h3><p>廃棄コスト削減、<br>CSR・コンプライアンス対応</p></li>
+        <li><p class="tag">低ノイズ</p><h3>微小信号・高周波に対応</h3><p>半導体・精密装置など<br>高精度アプリへの適用が可能</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 比較 ===== -->
+  <section class="compare">
+    <div class="container">
+      <h2 class="sec-ttl">スリップリングならヒサワ技研</h2>
+      <div class="compare__wrap">
+        <div class="compare__box compare__box--old">
+          <h3 class="compare__head">従来のスリップリング</h3>
+          <div class="compare__body">
+            <figure><img src="img/cmp_old.jpg" alt="従来のブラシ式スリップリング" width="238" height="238"></figure>
+            <div class="compare__txt">
+              <p class="compare__name">摺動通電</p>
+              <ul class="arrow-list"><li>摩耗粉が発生</li><li>ノイズが問題になる</li><li>寿命が短い</li><li>定期的なメンテナンスが必要</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="compare__box compare__box--new">
+          <h3 class="compare__head">ヒサワ技研のスリップリング</h3>
+          <div class="compare__body">
+            <figure><img src="img/cmp_new.jpg" alt="ヒサワ技研の転動式スリップリング" width="238" height="238"></figure>
+            <div class="compare__txt">
+              <p class="compare__name">自転＋公転<small>（ほぼ滑りゼロ）</small></p>
+              <ul class="arrow-list arrow-list--red"><li>摩耗粉問題解消</li><li>ノイズレス</li><li>接触抵抗が小さい</li><li>回転トルクが軽い</li><li>メンテサイクルが長い</li><li>一部部品の入れ替えで<br>継続使用可</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 製品紹介（スライド） ===== -->
+  <section class="products">
+    <div class="container">
+      <div class="products__head">
+        <h2 class="sec-ttl sec-ttl--lg">製品紹介</h2>
+        <div class="products__lead">
+          <p class="strong">「転動式ロータリーコネクタ」は、従来のスリップリングの常識を覆す低ノイズ・長寿命・低トルクを実現した製品です。</p>
+          <p>16年以上にわたり磨き続けてきたこの独自技術は、精密測定器やFA機器、さらには次世代エネルギー分野まで、多岐にわたる業界の大手企業様から厚い信頼をいただいています。</p>
+        </div>
+      </div>
+      <div class="slider" id="productSlider">
+        <div class="slider__viewport">
+          <ul class="slider__track">
+            <li class="pcard"><a href="#"><span class="cat">スリップリング</span><span class="name">標準品</span><img src="img/product1.jpg" alt="スリップリング 標準品" width="263" height="260"><i class="ext"></i></a></li>
+            <li class="pcard"><a href="#"><span class="cat">スリップリング</span><span class="name">応用事例</span><img src="img/product2.jpg" alt="スリップリング 応用事例" width="263" height="260"><i class="ext"></i></a></li>
+            <li class="pcard"><a href="#"><span class="cat">特注コネクタ・配線事業</span><span class="name">真空コネクタ</span><img src="img/product3.jpg" alt="真空コネクタ" width="263" height="260"><i class="ext"></i></a></li>
+            <li class="pcard"><a href="#"><span class="cat">特注コネクタ・配線事業</span><span class="name">特注コネクタ</span><img src="img/product4.jpg" alt="特注コネクタ" width="263" height="260"><i class="ext"></i></a></li>
+          </ul>
+        </div>
+        <div class="slider__nav">
+          <button type="button" class="slider__prev" aria-label="前へ"></button>
+          <button type="button" class="slider__next" aria-label="次へ"></button>
+        </div>
+      </div>
+      <a class="tokuchu" href="#"><span>スリップリングの<br class="sp">「特注品」にも<br class="sp">対応します<i class="ext ext--w"></i></span><picture><source media="(max-width:767px)" srcset="img/tokuchu_sp.png"><img src="img/tokuchu.png" alt="" width="312" height="150"></picture></a>
+    </div>
+  </section>
+
+  <!-- ===== YouTube ===== -->
+  <section class="youtube">
+    <div class="container">
+      <h2 class="sec-ttl sec-ttl--lg">YouTube動画</h2>
+      <ul class="youtube__list">
+        <li><a href="https://www.youtube.com/@HisawaGiken" target="_blank" rel="noopener"><span class="thumb"><img src="img/yt1.jpg" alt="クリーンブースを導入しました！" width="563" height="317"><i class="play"></i></span><span class="cap">クリーンブースを導入しました!</span></a></li>
+        <li><a href="https://www.youtube.com/@HisawaGiken" target="_blank" rel="noopener"><span class="thumb"><img src="img/yt2.jpg" alt="ロタリーコネクタ試験風景" width="563" height="317"><i class="play"></i></span><span class="cap">ロタリーコネクタ試験風景</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 新着情報 ===== -->
+  <section class="news">
+    <div class="container news__inner">
+      <h2 class="sec-ttl sec-ttl--lg">新着情報</h2>
+      <div class="news__body">
+        <!-- WP: 新着情報 最新3件（WP_Query: post_type=post / category=news / posts_per_page=3 のループに置き換え） -->
+        <ul class="news__list">
+          <li><a href="#"><time datetime="2026-10-10">2026年10月10日</time><span class="ttl">ホームページをリニューアルいたしました。</span></a></li>
+          <li><a href="#"><time datetime="2026-10-15">2026年10月15日</time><span class="ttl">記事タイトルがはいります。</span></a></li>
+          <li><a href="#"><time datetime="2026-10-20">2026年10月20日</time><span class="ttl">記事タイトルがはいります。</span></a></li>
+        </ul>
+        <!-- /WP: 新着情報 -->
+        <!-- WP: 新着情報 一覧ページへのリンク（get_category_link 等） -->
+        <a class="news__more" href="#"><i class="ext"></i>記事一覧へ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ソーシャルメディア ===== -->
+  <section class="social">
+    <div class="container social__inner">
+      <h2 class="sec-ttl sec-ttl--lg">ソーシャルメディア</h2>
+      <ul class="social__list">
+        <li><a href="https://x.com/hisawagiken" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="ico-x" aria-hidden="true"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.3H4.3z"/></svg><span><small>株式会社ヒサワ技研</small>X公式アカウント</span></a></li>
+        <!-- WP: ブログ（WordPressのブログ一覧ページURLに差し替え） -->
+        <li><a href="#"><img src="img/logo_mark.png" alt="" width="66" height="68"><span><small>株式会社ヒサワ技研</small>公式ブログ</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== お問合せ ===== -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__txt">
+        <h2>お問合せ</h2>
+        <p class="lead">どんなことでもお気軽にご相談ください。</p>
+        <p class="note">図面がある場合は、より具体的なご提案がスムーズに行えます。</p>
+      </div>
+      <div class="contact__box">
+        <div class="contact__col">
+          <p class="contact__h">お電話でのお問合せ</p>
+          <a class="contact__btn" href="tel:0364248123"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>03-6424-8123</a>
+          <p class="contact__info">［ 受付時間 ］9:00 ～17:00<br>［ 定 休 日 ］土･日･祝</p>
+        </div>
+        <div class="contact__col">
+          <p class="contact__h">メールでのお問合せ</p>
+          <a class="contact__btn contact__btn--mail" href="#"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1 1l12 9 12-9M1 17l9-7M25 17l-9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>お問合せフォーム</a>
+          <p class="contact__info contact__info--c">24時間受付中</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__company">
+      <p class="footer__logo"><img src="img/logo.png" alt="Hisawa Giken" width="350" height="68"></p>
+      <p class="footer__name">株式会社 ヒサワ技研</p>
+      <address>〒144-0055<br>東京都大田区仲六郷4-32-6 innoba大田 401号室<br>TEL：03-6424-8123</address>
+    </div>
+    <div class="footer__nav">
+      <ul class="fnav">
+        <li><a href="./" class="fnav__top">TOP</a></li>
+        <li><a href="#">スリップリング</a><ul><li><a href="#">標準品</a></li><li><a href="#">応用事例</a></li><li><a href="#">技術資料</a></li></ul></li>
+        <li><a href="#">特注コネクタ・配線事業</a><ul><li><a href="#">真空コネクタ</a></li><li><a href="#">特注コネクタ</a></li><li><a href="#">技術資料</a></li></ul></li>
+        <li><a href="#">ケーブルアセンブリ</a><ul><li><a href="#">事例1</a></li><li><a href="#">事例2</a></li><li><a href="#">技術資料</a></li></ul></li>
+      </ul>
+      <ul class="fnav">
+        <li><a href="#">計測事業</a><ul><li><a href="#">キーエンス1</a></li><li><a href="#">キーエンス2</a></li><li><a href="#">キーエンス3</a></li></ul></li>
+        <li><a href="#">社内設備</a></li>
+        <li><a href="#">会社情報</a></li>
+        <li><a href="#contact">お問合せ</a></li>
+        <li class="fnav__npo"><a href="#"><img src="img/npo.png" alt="認定NPO法人 D×P" width="190" height="48"></a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">Copyright (C) HISAWA. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
